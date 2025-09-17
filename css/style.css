@@ -1,0 +1,94 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    color: #2d3436;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* Container principal */
+.container {
+    background: #fff;
+    width: 100%;
+    max-width: 900px;
+    padding: 25px 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Título */
+.container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #0984e3;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Blocos de cada etapa */
+.etapa {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f5f6fa;
+    border-left: 6px solid #0984e3;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.etapa:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* Títulos das etapas */
+.etapa h2 {
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    color: #2d3436;
+}
+
+/* Lista de alunos */
+.etapa ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.etapa li {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: #dfe6e9;
+    border-left: 5px solid #6c5ce7;
+    transition: 0.3s;
+}
+
+.etapa li:hover {
+    background: #b2bec3;
+    transform: scale(1.02);
+}
+
+/* Média das notas */
+.etapa:last-child {
+    text-align: center;
+    background: #ffeaa7;
+    border-left: 6px solid #fdcb6e;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Animação */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
